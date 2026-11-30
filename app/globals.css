@@ -48,3 +48,59 @@
 .cover-style-3 .market-cover-art{width:48%;height:24%;right:8%;bottom:17%;transform:none}
 @media(max-width:760px){.slides-art{height:180px}.market-cover{padding:11px}.market-cover-copy h4{font-size:16px}.market-cover-copy small{font-size:6px}.market-cover-copy p{font-size:6px}.market-cover-brand{font-size:6px}}
 @media(max-width:390px){.slides-art{height:160px}.market-cover{padding:9px}.market-cover-copy h4{font-size:13px}}
+
+/* Photo-rich, genuinely varied presentation themes */
+.market-cover{isolation:isolate}
+.market-cover-photo{position:absolute;inset:0;background-size:cover;background-position:center;z-index:-1;opacity:.96}
+.market-cover-copy{max-width:78%;text-shadow:0 2px 12px #0005}
+.market-cover-copy h4{font-size:clamp(14px,1.65vw,22px)}
+.cover-card-style-0 .market-cover{border-radius:2px}
+.cover-card-style-1 .market-cover{border-radius:12px;justify-content:flex-end}
+.cover-card-style-1 .market-cover-photo{background-position:center 35%}
+.cover-card-style-1 .market-cover-copy{max-width:88%;padding-bottom:8px}
+.cover-card-style-1 .market-cover-accent{display:none}
+.cover-card-style-2 .market-cover{clip-path:polygon(0 0,88% 0,100% 14%,100% 100%,0 100%)}
+.cover-card-style-2 .market-cover-copy{max-width:62%}
+.cover-card-style-2 .market-cover-art{width:37%;height:54%;right:7%;bottom:22%;border-radius:45% 45% 4px 4px}
+.cover-card-style-3 .market-cover{background:#fff!important;color:#183252!important;border-top:6px solid}
+.cover-card-style-3 .market-cover-photo{inset:42% 0 0;background-image:linear-gradient(0deg,#10264c99,transparent),var(--cover-image);opacity:1}
+.cover-card-style-3 .market-cover-copy{max-width:85%;margin:0 0 auto;text-shadow:none}
+.cover-card-style-3 .market-cover-copy p{color:#52647e}
+.cover-card-style-3 .market-cover-accent{display:none}
+.cover-card-style-4 .market-cover{justify-content:flex-end}
+.cover-card-style-4 .market-cover-copy{max-width:88%;background:#071b36c9;padding:9px;border-left:3px solid #fff}
+.cover-card-style-4 .market-cover-accent{display:none}
+.cover-card-style-5 .market-cover{border-radius:18px}
+.cover-card-style-5 .market-cover-photo{inset:8px;border-radius:12px}
+.cover-card-style-5 .market-cover-copy{background:#10264cbb;padding:10px;border-radius:7px;max-width:90%}
+.cover-card-style-6 .market-cover{background:#fff!important;color:#172d4b!important}
+.cover-card-style-6 .market-cover-photo{inset:0 0 0 43%;opacity:1;background-image:linear-gradient(90deg,#fff 0%,transparent 48%),var(--cover-image)}
+.cover-card-style-6 .market-cover-copy{max-width:58%;text-shadow:none}
+.cover-card-style-6 .market-cover-copy p{color:#5e7088}
+.cover-card-style-6 .market-cover-accent{display:none}
+.cover-card-style-7 .market-cover{justify-content:center;text-align:center}
+.cover-card-style-7 .market-cover-photo{opacity:.75}
+.cover-card-style-7 .market-cover-copy{max-width:90%;margin:auto;background:#10264c99;padding:12px;border-radius:8px}
+.cover-card-style-7 .market-cover-art{display:none}
+.cover-content{width:100%;height:100%;min-height:0;flex:1;justify-content:center;padding:5% 7%;background-size:cover;background-position:center;position:relative;overflow:hidden;color:white}
+.cover-content small,.cover-content h2,.cover-content p,.cover-photo-tag{position:relative;z-index:2}
+.cover-content h2{max-width:72%;font-size:clamp(24px,4.1vw,54px);text-shadow:0 3px 20px #0007}
+.cover-content p{color:#fff;max-width:55%}
+.cover-photo-tag{font-size:clamp(5px,.7vw,8px);letter-spacing:.17em;font-weight:900;opacity:.8;margin-top:12px}
+.cover-shape{display:none}
+.cover-layout-1{justify-content:flex-end;text-align:left;background-position:center 40%}
+.cover-layout-1 h2{max-width:85%;font-size:clamp(27px,4.5vw,58px)}
+.cover-layout-2{background-position:center;justify-content:center}
+.cover-layout-2 h2{max-width:62%}
+.cover-layout-3{background-position:center 55%;text-align:center;align-items:center}
+.cover-layout-3 h2{max-width:85%}
+.content-slide{min-height:0}
+.slide-visual{background-size:cover;background-position:center;position:relative}
+.slide-visual i{background:#ffffffb8;box-shadow:0 2px 10px #0002}
+.content-layout-1{grid-template-columns:.85fr 1.15fr}
+.content-layout-1 .slide-visual{height:88%;border-radius:12px 12px 50px 12px}
+.content-layout-2{grid-template-columns:1fr}
+.content-layout-2 .slide-visual{height:38%;min-height:55px}
+.content-layout-3{grid-template-columns:1.2fr .8fr}
+.content-layout-3 .slide-visual{height:90%;border-radius:50% 8px 50% 8px}
+@media(max-width:700px){.slides-art{height:190px}.market-cover-copy h4{font-size:15px}.cover-content{padding:6%}.cover-content h2{font-size:clamp(22px,5vw,36px)}}
