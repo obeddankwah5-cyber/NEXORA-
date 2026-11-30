@@ -61,14 +61,6 @@ export async function GET(request: NextRequest) {
       if (srcset) add(srcset.split(",").pop()?.trim().split(/\s+/)[0]);
     }
 
-    // Open Graph and Twitter images are explicitly selected by the official site.
-    for (const tag of html.match(/<meta\b[^>]*>/gi) ?? []) {
-      const key = (getAttribute(tag, "property") || getAttribute(tag, "name") || "").toLowerCase();
-      if (["og:image", "og:image:url", "twitter:image", "twitter:image:src"].includes(key)) {
-        add(getAttribute(tag, "content"));
-      }
-    }
-
     // Finally, use a site icon only when no dedicated brand image is published.
     if (!candidates.length) {
       for (const tag of html.match(/<link\b[^>]*>/gi) ?? []) {
