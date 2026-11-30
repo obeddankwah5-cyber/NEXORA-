@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 
-type Work = { title?: string; author?: { family?: string; given?: string }[]; published?: { date-parts?: number[][] }; "published-print"?: { "date-parts"?: number[][] }; DOI?: string; URL?: string; "container-title"?: string[]; volume?: string; issue?: string; page?: string };
+type Work = { title?: string; author?: { family?: string; given?: string }[]; published?: { "date-parts"?: number[][] }; "published-print"?: { "date-parts"?: number[][] }; DOI?: string; URL?: string; "container-title"?: string[]; volume?: string; issue?: string; page?: string };
 
 async function findSources(query: string) {
   const url = new URL("https://api.crossref.org/works");
