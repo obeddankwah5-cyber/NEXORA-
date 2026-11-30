@@ -16,7 +16,7 @@ export async function GET(request: NextRequest) {
     if (!response.ok) return new NextResponse(null, { status: 404 });
 
     const html = await response.text();
-    const tags = html.match(/<img\\b[^>]*>/gi) ?? [];
+    const tags = html.match(/<img\b[^>]*>/gi) ?? [];
     let candidate = "";
 
     for (const tag of tags) {
@@ -26,7 +26,7 @@ export async function GET(request: NextRequest) {
 
       const resolved = new URL(src, site);
       if (resolved.hostname !== site.hostname && !resolved.hostname.endsWith("." + site.hostname)) continue;
-      if (!/\\.(png|jpe?g|webp|svg)(?:[?#]|$)/i.test(resolved.href)) continue;
+      if (!/\.(png|jpe?g|webp|svg)(?:[?#]|$)/i.test(resolved.href)) continue;
       candidate = resolved.href;
       break;
     }
