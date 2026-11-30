@@ -1,4 +1,14 @@
 export type InstitutionLogo = { name: string; aliases: string[]; website: string; logo: string };
+
+export function normaliseInstitutionName(value: string) {
+  return value.toLowerCase().normalize("NFKD").replace(/[\\u0300-\\u036f]/g, "").replace(/&/g, "and").replace(/[^a-z0-9]/g, "");
+}
+
+export function findInstitution(value: string) {
+  const key = normaliseInstitutionName(value);
+  if (!key) return undefined;
+  return institutionLogos.find(item => [item.name, ...item.aliases].some(candidate => normaliseInstitutionName(candidate) === key));
+}
 /**
  * Keep this registry deliberately conservative. Add a logo only after its image
  * has been checked against the institution's official brand asset. The UI does
