@@ -40,7 +40,7 @@ export const institutionLogos: InstitutionLogo[] = [
   { name: "Accra Technical University", aliases: ["ATU"], website: "https://atu.edu.gh", logo: "/api/institution-logo?school=Accra%20Technical%20University" },
   { name: "Bolgatanga Technical University", aliases: ["BTU"], website: "https://btu.edu.gh", logo: "/api/institution-logo?school=Bolgatanga%20Technical%20University" },
   { name: "Cape Coast Technical University", aliases: ["CCTU"], website: "https://cctu.edu.gh", logo: "/api/institution-logo?school=Cape%20Coast%20Technical%20University" },
-  { name: "Dr. Hilla Limann Technical University", aliases: ["DHLTU","Wa Technical University"], website: "https://dhltu.edu.gh", logo: "/api/institution-logo?school=Dr.%20Hilla%20Limann%20Technical%20University" },
+  { name: "Dr. Hilla Limann Technical University", aliases: ["DHLTU","Wa Technical University"], website: "https://www.dhltu.edu.gh", logo: "/api/institution-logo?school=Dr.%20Hilla%20Limann%20Technical%20University" },
   { name: "Ho Technical University", aliases: ["HTU"], website: "https://htu.edu.gh", logo: "/api/institution-logo?school=Ho%20Technical%20University" },
   { name: "Koforidua Technical University", aliases: ["KTU"], website: "https://ktu.edu.gh", logo: "/api/institution-logo?school=Koforidua%20Technical%20University" },
   { name: "Kumasi Technical University", aliases: ["KsTU","KSTU"], website: "https://kstu.edu.gh", logo: "/api/institution-logo?school=Kumasi%20Technical%20University" },
@@ -50,6 +50,6 @@ export const institutionLogos: InstitutionLogo[] = [
   { name: "Akrofi-Christaller Institute of Theology, Mission and Culture", aliases: ["ACIM"], website: "https://acighana.org", logo: "/api/institution-logo?school=Akrofi-Christaller%20Institute%20of%20Theology%2C%20Mission%20and%20Culture" },
   { name: "All Nations University", aliases: ["ANU"], website: "https://anu.edu.gh", logo: "/api/institution-logo?school=All%20Nations%20University" },
   { name: "Catholic University of Ghana", aliases: ["CUG","Catholic University"], website: "https://cug.edu.gh", logo: "/api/institution-logo?school=Catholic%20University%20of%20Ghana" },
-  { name: "Presbyterian University", aliases: ["PU"], website: "https://presbyuniversity.edu.gh", logo: "/api/institution-logo?school=Presbyterian%20University" },
-  { name: "Trinity Theological Seminary", aliases: ["TTS"], website: "https://tts.edu.gh", logo: "/api/institution-logo?school=Trinity%20Theological%20Seminary" }
+  { name: "Presbyterian University", aliases: ["PU"], website: "https://www.presbyuniversity.edu.gh", logo: "/api/institution-logo?school=Presbyterian%20University" },
+  { name: "Trinity Theological Seminary", aliases: ["TTS"], website: "https://trinity.edu.gh", logo: "/api/institution-logo?school=Trinity%20Theological%20Seminary" }
 ];
