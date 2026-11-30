@@ -1,7 +1,7 @@
 export type InstitutionLogo = { name: string; aliases: string[]; website: string; logo: string };
 
 export function normaliseInstitutionName(value: string) {
-  return value.toLowerCase().normalize("NFKD").replace(/[\\u0300-\\u036f]/g, "").replace(/&/g, "and").replace(/[^a-z0-9]/g, "");
+  return value.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, "and").replace(/[^a-z0-9]/g, "");
 }
 
 export function findInstitution(value: string) {
