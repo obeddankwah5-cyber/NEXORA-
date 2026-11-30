@@ -250,3 +250,33 @@
 .school-logo-preview-copy button{align-self:flex-start;border:0;background:transparent;color:#a34b55;text-decoration:underline;font-size:10px;padding:3px 0;cursor:pointer}
 .school-logo-not-found{background:#fafbfd;border-style:dashed}
 @media(max-width:480px){.school-logo-preview{gap:10px;padding:10px}.school-logo-preview-art{width:72px;height:72px;flex-basis:72px}}
+
+
+/* Premium academic document canvas */
+.assignment-workspace{grid-template-columns:minmax(290px,.72fr) minmax(0,1.28fr);gap:22px;align-items:start}
+.assignment-result{padding:0;background:#eaf0f7;border:1px solid #dce5f0;border-radius:18px;min-height:620px;overflow:hidden;box-shadow:0 16px 42px #102b4b12}
+.assignment-paper{max-width:900px;min-height:620px;margin:0 auto;background:#fff;box-shadow:0 10px 34px #102b4b12}
+.assignment-paper-brand{height:64px;padding:0 30px;display:flex;align-items:center;gap:11px;background:linear-gradient(105deg,#0b1d3a,#173d70);color:#fff}
+.assignment-paper-brand>span{width:30px;height:30px;display:grid;place-items:center;border-radius:9px;background:linear-gradient(135deg,#4b86f4,#5bd0df);font:900 17px Manrope}
+.assignment-paper-brand>div{display:flex;flex-direction:column;gap:3px}
+.assignment-paper-brand>div b{font:800 10px Manrope;letter-spacing:.13em}
+.assignment-paper-brand>div small{font-size:7px;letter-spacing:.15em;color:#b8cbe4}
+.assignment-paper-brand>i{margin-left:auto;font-style:normal;font-size:8px;letter-spacing:.16em;color:#c5ddff;border:1px solid #ffffff42;padding:7px 10px;border-radius:30px}
+.assignment-paper-content{padding:clamp(20px,3.2vw,42px);color:#263b56}
+.assignment-result-head{padding:0 0 23px;margin:0 0 24px;border-bottom:1px solid #e4eaf2;position:relative}
+.assignment-result-head small{display:inline-block;font-size:8px;letter-spacing:.2em;color:#4779c4;font-weight:900;margin-bottom:8px}
+.assignment-result-head h2{font:800 clamp(24px,3vw,34px)/1.14 Manrope;color:#102c50;letter-spacing:-.045em;margin:0 0 10px;max-width:700px}
+.assignment-result-head p{font-size:11px;line-height:1.7;color:#8290a3;margin:0 0 14px}
+.assignment-result-head button{border-radius:9px;background:linear-gradient(100deg,#2767dd,#438bf4);box-shadow:0 8px 18px #286bdb30;padding:10px 14px}
+.assignment-paper-content section{position:relative;padding:19px 20px;margin:15px 0 0;border:1px solid #e7edf5;border-radius:12px;background:linear-gradient(145deg,#fff,#fbfcfe)}
+.assignment-paper-content section h3{font:800 14px Manrope;color:#183c68;letter-spacing:-.02em;margin:0 0 10px;display:flex;align-items:center;gap:9px}
+.assignment-paper-content section h3:before{content:"";width:4px;height:17px;border-radius:4px;background:linear-gradient(#3679e9,#54c8d7)}
+.assignment-paper-content section p{font:400 12px/1.9 "DM Sans",sans-serif;color:#4e6077;margin:0;white-space:pre-line}
+.assignment-paper-content section li{font-size:11px;line-height:1.8;color:#53657d;margin:6px 0;padding-left:3px}
+.assignment-paper-content section ol,.assignment-paper-content section ul{padding-left:20px;margin:8px 0}
+.assignment-paper-content section a{display:inline-block;color:#2d69ac;font-size:10px;font-weight:800;text-decoration:none}
+.assignment-paper-content section:last-child{background:#f5f8fc;border-style:dashed}
+.school-suggestion-note{font-size:10px;color:#70829b;margin-top:6px}
+@media(max-width:1000px){.assignment-workspace{grid-template-columns:1fr}.assignment-result{min-height:480px}}
+@media(max-width:600px){.assignment-paper-brand{padding:0 16px}.assignment-paper-content{padding:18px 14px}.assignment-paper-brand>i{font-size:7px;padding:6px 7px}.assignment-paper-content section{padding:15px 14px}}
+@media print{body{background:#fff!important}.assignment-workspace{display:block!important}.assignment-workspace>.academic-form{display:none!important}.assignment-result{border:0!important;box-shadow:none!important;background:#fff!important;overflow:visible!important}.assignment-paper{max-width:none!important;box-shadow:none!important}.assignment-paper-brand{-webkit-print-color-adjust:exact;print-color-adjust:exact}.assignment-paper-content section{break-inside:avoid}.assignment-result-head button{display:none!important}}
