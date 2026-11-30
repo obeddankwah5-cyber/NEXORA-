@@ -376,3 +376,16 @@
 .plain-template .market-cover-copy h4{font:600 clamp(13px,1.5vw,19px)/1.2 Georgia,serif;color:#1e2d42;margin:11px 0}
 .plain-template .market-cover-copy p{font-size:6px;color:#788493;opacity:1}
 .plain-template .market-cover-brand{color:#8a95a3}
+
+.presentation-source-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:4px 0 22px}
+.presentation-source-card{min-height:185px;text-align:left;padding:20px;border:1px solid #dfe7f2;border-radius:16px;background:linear-gradient(145deg,#fff,#f7faff);display:flex;flex-direction:column;align-items:flex-start;gap:10px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.presentation-source-card:hover{transform:translateY(-3px);box-shadow:0 15px 32px #18365c16}
+.presentation-source-card.active{border:2px solid #3978e8;background:linear-gradient(145deg,#f0f6ff,#fff);box-shadow:0 12px 30px #3677ef18}
+.source-icon{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#173b70,#3479e8);color:#fff;display:grid;place-items:center}
+.presentation-source-card b{font:800 15px Manrope;color:#183252}
+.presentation-source-card small{font-size:10px;line-height:1.65;color:#7d8da4}
+.presentation-source-card em{font-style:normal;font-size:8px;letter-spacing:.12em;font-weight:900;color:#3975df;margin-top:auto}
+.selected-source-files{display:flex;flex-direction:column;gap:6px;margin:10px 0;padding:10px;background:#f1f6fd;border-radius:9px;font-size:9px;color:#536984}
+.selected-source-files button{align-self:flex-start;color:#286bdc;font-weight:800}
+.presentation-source-card:focus-visible{outline:3px solid #8bb5ff;outline-offset:3px}
+@media(max-width:760px){.presentation-source-grid{grid-template-columns:1fr}.presentation-source-card{min-height:0;padding:15px;display:grid;grid-template-columns:42px 1fr;column-gap:12px}.presentation-source-card .source-icon{grid-row:span 3}.presentation-source-card b,.presentation-source-card small,.presentation-source-card em{grid-column:2}.presentation-source-card em{margin-top:2px}}
