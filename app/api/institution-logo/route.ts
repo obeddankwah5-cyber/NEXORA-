@@ -70,26 +70,14 @@ export async function GET(request: NextRequest) {
       }
     }
 
-    for (const candidate of candidates) {
-      try {
-        const imageResponse = await fetch(candidate, {
-          method: "HEAD",
-          headers: { "User-Agent": "Mozilla/5.0 NEXORA logo preview" },
-          redirect: "follow",
-          signal: AbortSignal.timeout(5000),
-          cache: "force-cache",
-          next: { revalidate: 86400 }
-        });
-        const type = imageResponse.headers.get("content-type") || "";
-        if (imageResponse.ok && type.startsWith("image/")) {
-          return NextResponse.redirect(candidate, {
-            status: 302,
-            headers: { "Cache-Control": "public, s-maxage=86400, stale-while-revalidate=604800" }
-          });
-        }
-      } catch {
-        // Try the next official-site candidate.
-      }
+    // Do not require HEAD requests: many university servers block HEAD even
+    // when the image itself is publicly accessible. The browser validates the
+    // image and the UI provides a safe upload fallback if it cannot render.
+    if (candidates.length) {
+      return NextResponse.redirect(candidates[0], {
+        status: 302,
+        headers: { "Cache-Control": "public, s-maxage=86400, stale-while-revalidate=604800" }
+      });
     }
 
     return new NextResponse(null, { status: 404 });
