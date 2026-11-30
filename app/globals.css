@@ -104,3 +104,43 @@
 .content-layout-3{grid-template-columns:1.2fr .8fr}
 .content-layout-3 .slide-visual{height:90%;border-radius:50% 8px 50% 8px}
 @media(max-width:700px){.slides-art{height:190px}.market-cover-copy h4{font-size:15px}.cover-content{padding:6%}.cover-content h2{font-size:clamp(22px,5vw,36px)}}
+
+/* Distinct slide layout families: split, immersive, editorial, cards, data and quote */
+.variant-split{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;padding:5% 7%;flex:1;min-height:0}
+.variant-split>div:first-child{max-width:100%}
+.variant-split h2,.variant-fullimage h2,.variant-editorial h2,.variant-cards h2,.variant-data h2,.variant-quote h2{font-size:clamp(18px,3vw,38px);line-height:1.05;letter-spacing:-.04em;margin:10px 0}
+.variant-split p,.variant-fullimage p,.variant-editorial p,.variant-data p,.variant-quote p{font-size:clamp(8px,1.1vw,13px);line-height:1.5;opacity:.78}
+.variant-split .slide-visual{height:78%;min-height:90px;border-radius:48% 8px 8px 8px;background-size:cover;background-position:center}
+.variant-split ul{padding-left:15px;font-size:clamp(7px,.9vw,11px);line-height:1.8}
+.variant-fullimage{flex:1;min-height:0;padding:7% 8%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;background-size:cover;background-position:center;color:#fff}
+.variant-fullimage h2{max-width:65%;font-size:clamp(23px,4vw,49px)}
+.variant-fullimage p{max-width:48%;color:#fff}
+.variant-fullimage ul{font-size:clamp(7px,.9vw,11px);line-height:1.8;padding-left:16px}
+.variant-editorial{flex:1;min-height:0;padding:5% 7%;display:grid;grid-template-columns:1.05fr .95fr;grid-template-rows:1fr auto;gap:12px;align-items:center}
+.variant-editorial>div:first-child{align-self:end}
+.variant-editorial h2{font-size:clamp(22px,3.8vw,45px)}
+.editorial-photo{height:100%;min-height:100px;background-size:cover;background-position:center;border-radius:2px 42px 2px 2px}
+.editorial-stat{grid-column:1/-1;display:flex;align-items:center;gap:12px;border-top:1px solid currentColor;padding-top:8px}
+.editorial-stat b{font-size:clamp(24px,4vw,44px);color:var(--unused)}
+.editorial-stat span{font-size:clamp(7px,.9vw,11px);line-height:1.35}
+.variant-cards{flex:1;min-height:0;padding:5% 7%;display:flex;flex-direction:column;justify-content:center}
+.variant-cards h2{max-width:85%;margin-bottom:6%}
+.point-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.point-cards>div{background:#fff;border-radius:7px;padding:12px 9px;min-height:85px;box-shadow:0 5px 20px #10264c12;display:flex;flex-direction:column;gap:7px}
+.point-cards b{font-size:clamp(14px,2vw,23px);opacity:.45}
+.point-cards strong{font-size:clamp(8px,1.1vw,13px)}
+.point-cards p{font-size:clamp(6px,.8vw,10px);margin:0;opacity:.65}
+.variant-data{flex:1;min-height:0;padding:5% 7%;display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
+.variant-data h2{font-size:clamp(20px,3vw,36px)}
+.data-graphic{background:#fff;border-radius:8px;padding:12px;box-shadow:0 6px 24px #10264c12}
+.data-graphic>div{height:120px;display:flex;align-items:end;gap:8px;border-bottom:1px solid #dce4ee;padding:0 5px}
+.data-graphic i{flex:1;border-radius:4px 4px 0 0;background:linear-gradient(180deg,#6e9bd4,#244b7e);height:38%}
+.data-graphic i:nth-child(2){height:66%}.data-graphic i:nth-child(3){height:52%}.data-graphic i:nth-child(4){height:88%}.data-graphic i:nth-child(5){height:72%}
+.data-graphic span{display:block;font-size:6px;letter-spacing:.15em;margin-top:9px;opacity:.6}
+.variant-quote{flex:1;min-height:0;padding:5% 8%;display:grid;grid-template-columns:.7fr 1.3fr;grid-template-rows:1fr auto;gap:8px;align-items:center}
+.variant-quote .quote-mark{font:900 clamp(65px,10vw,120px)/.7 Georgia;opacity:.25}
+.variant-quote h2{font-size:clamp(22px,3.6vw,43px)}
+.variant-quote p{grid-column:1;grid-row:2}
+.quote-image{grid-column:2;grid-row:1/3;height:90%;min-height:100px;background-size:cover;background-position:center;border-radius:50% 50% 4px 4px}
+.variant-quote small{grid-column:1;grid-row:2;align-self:end;font-size:6px;letter-spacing:.12em}
+@media(max-width:600px){.variant-split,.variant-data{gap:3%;padding:5%}.variant-split h2,.variant-data h2{font-size:20px}.variant-fullimage h2{max-width:85%}.variant-fullimage p{max-width:75%}.point-cards{gap:5px}.point-cards>div{padding:7px 5px;min-height:65px}.variant-editorial{gap:7px}.variant-quote{padding:5%}.data-graphic>div{height:85px}}
