@@ -22,3 +22,29 @@
 .mini-chart>div i:nth-child(2){height:82%}.mini-chart>div i:nth-child(3){height:62%}
 .deck-count{position:absolute;right:10px;bottom:8px;font-size:6px;font-weight:900;letter-spacing:.13em;color:#7185a4;background:#ffffffd9;border:1px solid #ffffff;border-radius:20px;padding:5px 7px;z-index:4}
 @media(max-width:760px){.slides-art{height:145px}.mini-slide{padding:7px}.mini-cover{padding:9px}.mini-cover b{font-size:11px}.deck-count{font-size:5px;right:6px;bottom:5px}}
+
+/* Clear, legible PowerPoint cover artwork in the marketplace grid */
+.slides-art{height:218px;position:relative;overflow:hidden;padding:13px 10px 23px;display:flex;align-items:center;justify-content:center}
+.cover-stack{position:relative;width:90%;height:100%;display:grid;place-items:center}
+.cover-back{position:absolute;width:84%;height:83%;background:#fff;border-top:5px solid;border-radius:3px;box-shadow:0 8px 18px #10294a18}
+.cover-back-one{transform:translate(9px,-5px) rotate(3deg);opacity:.9}
+.cover-back-two{transform:translate(17px,-10px) rotate(6deg);opacity:.7}
+.market-cover{position:relative;z-index:3;width:91%;height:91%;border-radius:3px;overflow:hidden;box-shadow:0 12px 26px #14294a30;padding:15px;display:flex;flex-direction:column;justify-content:space-between}
+.market-cover-accent{position:absolute;right:-14%;top:-38%;width:62%;height:160%;border-radius:50%;opacity:.88;transform:rotate(25deg)}
+.market-cover-copy{position:relative;z-index:2;max-width:77%;margin:auto 0}
+.market-cover-copy small{font-size:6px;letter-spacing:.17em;font-weight:800;opacity:.82}
+.market-cover-copy h4{font:800 clamp(13px,1.55vw,21px)/1.03 Manrope;margin:9px 0 7px;letter-spacing:-.045em;overflow-wrap:anywhere}
+.market-cover-copy p{font-size:6px;letter-spacing:.04em;opacity:.78;margin:0}
+.market-cover-art{position:absolute;right:9%;bottom:19%;width:25%;height:34%;border-radius:3px;transform:rotate(7deg);opacity:.9;box-shadow:0 5px 15px #0002}
+.market-cover-brand{position:relative;z-index:2;font-size:6px;letter-spacing:.22em;font-weight:900;opacity:.8}
+.cover-style-1 .market-cover-copy{max-width:85%;text-align:center;margin:auto}
+.cover-style-1 .market-cover-accent{width:75%;height:100%;right:12%;top:5%;border-radius:4px;opacity:.2}
+.cover-style-1 .market-cover-art{width:38%;height:19%;right:31%;bottom:19%;transform:none}
+.cover-style-2 .market-cover-copy{max-width:64%}
+.cover-style-2 .market-cover-art{width:35%;height:52%;right:7%;bottom:22%;transform:rotate(0);border-radius:45% 45% 4px 4px}
+.cover-style-3 .market-cover{background:#fff!important;color:#182d4c!important;border-top:5px solid}
+.cover-style-3 .market-cover-accent{width:34%;height:110%;right:0;top:0;border-radius:0;opacity:.18}
+.cover-style-3 .market-cover-copy h4{font-size:clamp(13px,1.45vw,19px)}
+.cover-style-3 .market-cover-art{width:48%;height:24%;right:8%;bottom:17%;transform:none}
+@media(max-width:760px){.slides-art{height:180px}.market-cover{padding:11px}.market-cover-copy h4{font-size:16px}.market-cover-copy small{font-size:6px}.market-cover-copy p{font-size:6px}.market-cover-brand{font-size:6px}}
+@media(max-width:390px){.slides-art{height:160px}.market-cover{padding:9px}.market-cover-copy h4{font-size:13px}}
