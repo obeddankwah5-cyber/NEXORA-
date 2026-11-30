@@ -10,7 +10,7 @@ export async function GET(request: NextRequest) {
     const response = await fetch(site, { headers: { "User-Agent": "Mozilla/5.0 NEXORA institution logo lookup" }, cache: "force-cache", next: { revalidate: 86400 } });
     if (!response.ok) return new NextResponse(null, { status: 404 });
     const html = await response.text();
-    const tags = html.match(/<img\\b[^>]*>/gi) ?? [];
+    const tags = html.match(/<img\b[^>]*>/gi) ?? [];
     let candidate = "";
     for (const tag of tags) {
       if (!/(logo|brand|crest|emblem)/i.test(tag)) continue;
@@ -18,7 +18,7 @@ export async function GET(request: NextRequest) {
       if (!src || /^(data:|blob:)/i.test(src)) continue;
       const resolved = new URL(src, site);
       if (resolved.hostname !== site.hostname && !resolved.hostname.endsWith("." + site.hostname)) continue;
-      if (!/\\.(png|jpe?g|webp|svg)(?:[?#]|$)/i.test(resolved.href)) continue;
+      if (!/\.(png|jpe?g|webp|svg)(?:[?#]|$)/i.test(resolved.href)) continue;
       candidate = resolved.href;
       break;
     }
