@@ -18,7 +18,7 @@ export const institutionLogos: InstitutionLogo[] = [
   { name: "University of Ghana", aliases: ["UG", "Legon"], website: "https://www.ug.edu.gh", logo: "/api/institution-logo?school=University%20of%20Ghana" },
   { name: "Kwame Nkrumah University of Science and Technology", aliases: ["KNUST", "Kwame Nkrumah University"], website: "https://www.knust.edu.gh", logo: "/api/institution-logo?school=Kwame%20Nkrumah%20University%20of%20Science%20and%20Technology" },
   { name: "University of Cape Coast", aliases: ["UCC", "Cape Coast University"], website: "https://ucc.edu.gh", logo: "/api/institution-logo?school=University%20of%20Cape%20Coast" },
-  { name: "University of Education, Winneba", aliases: ["UEW", "University of Education Winneba"], website: "https://www.uew.edu.gh", logo: "/api/institution-logo?school=University%20of%20Education%2C%20Winneba" },
+  { name: "University of Education, Winneba", aliases: ["UEW", "University of Education Winneba"], website: "https://www.uew.edu.gh", logo: "https://www.uew.edu.gh/sites/default/files/inline-images/logo-web.png" },
   { name: "University for Development Studies", aliases: ["UDS"], website: "https://www.uds.edu.gh", logo: "/api/institution-logo?school=University%20for%20Development%20Studies" },
   { name: "University of Professional Studies, Accra", aliases: ["UPSA", "University of Professional Studies"], website: "https://upsa.edu.gh", logo: "/api/institution-logo?school=University%20of%20Professional%20Studies%2C%20Accra" },
   { name: "Ghana Institute of Management and Public Administration", aliases: ["GIMPA"], website: "https://www.gimpa.edu.gh", logo: "/api/institution-logo?school=Ghana%20Institute%20of%20Management%20and%20Public%20Administration" },
