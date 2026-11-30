@@ -280,3 +280,87 @@
 @media(max-width:1000px){.assignment-workspace{grid-template-columns:1fr}.assignment-result{min-height:480px}}
 @media(max-width:600px){.assignment-paper-brand{padding:0 16px}.assignment-paper-content{padding:18px 14px}.assignment-paper-brand>i{font-size:7px;padding:6px 7px}.assignment-paper-content section{padding:15px 14px}}
 @media print{body{background:#fff!important}.assignment-workspace{display:block!important}.assignment-workspace>.academic-form{display:none!important}.assignment-result{border:0!important;box-shadow:none!important;background:#fff!important;overflow:visible!important}.assignment-paper{max-width:none!important;box-shadow:none!important}.assignment-paper-brand{-webkit-print-color-adjust:exact;print-color-adjust:exact}.assignment-paper-content section{break-inside:avoid}.assignment-result-head button{display:none!important}}
+
+
+/* Ten coordinated, image-led academic presentation art directions */
+.academic-slide .ad-photo{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.18;transition:transform .5s ease}
+.academic-slide .ad-cover-copy{position:absolute;inset:0;z-index:2;padding:7%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;color:#fff;background:linear-gradient(90deg,var(--ac) 0%,color-mix(in srgb,var(--ac) 84%,transparent) 58%,transparent 100%)}
+.academic-slide .ad-logo{width:42px;height:42px;object-fit:contain;background:#fff;border-radius:50%;padding:5px;margin-bottom:10px}
+.academic-slide .ad-cover-copy small,.academic-slide .ad-copy small{font-size:clamp(5px,.75vw,9px);font-weight:900;letter-spacing:.17em;opacity:.78}
+.academic-slide .ad-cover-copy h2{font:900 clamp(19px,4vw,50px)/1.02 Manrope;letter-spacing:-.05em;max-width:75%;margin:12px 0}
+.academic-slide .ad-cover-copy p{font-size:clamp(6px,.9vw,11px);margin:3px 0;opacity:.85}
+.academic-slide .ad-cover-copy>span{font-size:clamp(5px,.65vw,8px);letter-spacing:.2em;margin-top:14px;opacity:.65}
+.academic-slide .ad-rule{height:4px;width:48px;background:var(--ac2);margin:8px 0}
+.academic-slide .ad-kicker{position:absolute;z-index:2;top:7%;left:7%;right:7%;display:flex;align-items:center;gap:8px;font-size:clamp(5px,.7vw,8px);letter-spacing:.13em;font-weight:900;color:var(--ac);opacity:.78}
+.academic-slide .ad-kicker b{width:17px;height:4px;background:var(--ac2);border-radius:4px}
+.academic-slide .ad-kicker i{font-style:normal;margin-left:auto}
+.academic-slide .ad-content{position:absolute;inset:18% 7% 14%;display:grid;grid-template-columns:1.08fr .92fr;gap:5%;align-items:center;z-index:2}
+.academic-slide .ad-copy h2{font:900 clamp(15px,2.8vw,34px)/1.05 Manrope;letter-spacing:-.045em;margin:10px 0;color:var(--ac)}
+.academic-slide .ad-copy p{font-size:clamp(6px,.9vw,11px);line-height:1.7;color:#53657a;max-width:95%;white-space:pre-line}
+.academic-slide .ad-copy>span{font-size:clamp(5px,.65vw,8px);font-weight:900;letter-spacing:.12em;color:var(--ac2)}
+.academic-slide .ad-image-panel{height:85%;min-height:55px;background-size:cover;background-position:center;position:relative;border-radius:4px;box-shadow:0 10px 24px #0b1c3020}
+.academic-slide .ad-image-panel b{position:absolute;right:9px;bottom:5px;font:900 clamp(22px,4vw,48px) Manrope;color:#ffffffb8}
+.academic-slide .ad-footer{position:absolute;bottom:5%;left:7%;right:7%;display:flex;justify-content:space-between;z-index:2;font-size:clamp(5px,.65vw,8px);font-weight:900;letter-spacing:.12em;color:var(--ac2)}
+/* Vapor Trail: dramatic photo and layered title band */
+.academic-design-vapor .ad-photo{opacity:.85}
+.academic-design-vapor .ad-cover-copy{background:linear-gradient(90deg,#14284deF 0%,#14284dbb 48%,transparent 100%)}
+.academic-design-vapor .ad-cover-copy h2{background:#f5f1e9;color:#1b2e4c;padding:13px 18px;max-width:82%;box-shadow:8px 8px 0 #35b6c4}
+/* Editorial: restrained magazine typography and generous white space */
+.academic-design-editorial{background:#f6f1e9!important}
+.academic-design-editorial .ad-photo{opacity:.28;clip-path:polygon(52% 0,100% 0,100% 100%,67% 100%)}
+.academic-design-editorial .ad-cover-copy{background:linear-gradient(90deg,#f6f1e9 0%,#f6f1e9e8 58%,transparent 100%);color:#252c36}
+.academic-design-editorial .ad-cover-copy h2{font-family:Georgia,serif;font-weight:500;color:#242a35;border-left:5px solid #c28a61;padding-left:16px}
+.academic-design-editorial .ad-copy h2{font-family:Georgia,serif;font-weight:500}
+.academic-design-editorial .ad-image-panel{border-radius:48% 48% 3px 3px}
+/* Bright business: clear blocks, energetic accent and clean canvas */
+.academic-design-bright{background:#fff!important}
+.academic-design-bright .ad-cover-copy{background:linear-gradient(90deg,#fff 0%,#fffF 52%,#ffffff33 100%);color:#172b45}
+.academic-design-bright .ad-cover-copy h2{background:#f0c34e;color:#142743;padding:12px 18px;box-shadow:7px 7px 0 #e45e8b}
+.academic-design-bright .ad-copy h2{background:#edf4fb;padding:9px 12px;border-bottom:4px solid #2eabc3}
+.academic-design-bright .ad-image-panel{border-radius:2px 24px 2px 24px}
+/* Outdoor explorer: scenic photography, dark overlay and warm accents */
+.academic-design-outdoor{background:#132d3b!important}
+.academic-design-outdoor .ad-photo{opacity:.92}
+.academic-design-outdoor .ad-cover-copy{background:linear-gradient(90deg,#102a39ed,#102a3980 62%,transparent);color:#fff}
+.academic-design-outdoor .ad-cover-copy h2{max-width:68%;text-shadow:0 3px 18px #0008}
+.academic-design-outdoor .ad-content{background:#f4f0e6eF;padding:4%;inset:17% 6% 13%}
+.academic-design-outdoor .ad-image-panel{border-radius:45% 4% 4% 4%}
+/* Squiggle art: playful shapes and vivid graphic accents */
+.academic-design-squiggle{background:#101d38!important}
+.academic-design-squiggle:before{content:"";position:absolute;width:38%;height:70%;right:-8%;top:12%;background:#286be8;clip-path:polygon(50% 0,62% 22%,88% 8%,78% 35%,100% 50%,77% 62%,90% 90%,60% 78%,48% 100%,35% 76%,7% 89%,20% 60%,0 48%,23% 34%,10% 8%,39% 22%)}
+.academic-design-squiggle .ad-cover-copy{background:linear-gradient(90deg,#101d38f5,#101d3899 65%,transparent)}
+.academic-design-squiggle .ad-cover-copy h2{color:#fff}
+.academic-design-squiggle .ad-image-panel{border-radius:50%}
+/* Modern photo: cinematic image with warm translucent title card */
+.academic-design-modern .ad-photo{opacity:.8}
+.academic-design-modern .ad-cover-copy{background:linear-gradient(90deg,#251a18e8,#251a1877 65%,transparent)}
+.academic-design-modern .ad-cover-copy h2{background:#f7eee1;color:#30231f;padding:12px 16px}
+.academic-design-modern .ad-image-panel{filter:saturate(.8);border-radius:3px}
+/* Modern classic: geometric blue block and editorial photo strip */
+.academic-design-classic{background:#e9edf2!important}
+.academic-design-classic .ad-cover-copy{background:linear-gradient(90deg,#1e477d 0%,#1e477d 58%,transparent 58%)}
+.academic-design-classic .ad-cover-copy h2{background:#244e87;color:#fff;padding:15px 18px;max-width:70%}
+.academic-design-classic .ad-image-panel{border-radius:0;box-shadow:10px 10px 0 #e7a347}
+/* Minimalist: typography-first, no clutter */
+.academic-design-minimal{background:#fff!important}
+.academic-design-minimal .ad-photo{opacity:.08}
+.academic-design-minimal .ad-cover-copy{background:linear-gradient(90deg,#fff 0%,#ffff 65%,#ffffff55);color:#20252c}
+.academic-design-minimal .ad-cover-copy h2{font-weight:600;max-width:80%}
+.academic-design-minimal .ad-image-panel{border-radius:0;box-shadow:none;filter:grayscale(.25)}
+/* Dark modernist: charcoal canvas, vivid line and strong contrast */
+.academic-design-dark{background:#151a22!important}
+.academic-design-dark .ad-photo{opacity:.35;filter:grayscale(.4)}
+.academic-design-dark .ad-cover-copy{background:linear-gradient(90deg,#121820f5,#12182099 70%,transparent)}
+.academic-design-dark .ad-cover-copy h2{color:#fff;border-bottom:4px solid #e4774f;padding-bottom:13px}
+.academic-design-dark .ad-copy h2{color:#f4f5f6}
+.academic-design-dark .ad-copy p{color:#c2cbd5}
+.academic-design-dark .ad-content{background:#1d2632e8;padding:4%}
+.academic-design-dark .ad-footer,.academic-design-dark .ad-kicker{color:#d4e0ee}
+/* Corporate signature: structured navy, white panels and teal highlights */
+.academic-design-corporate{background:#eef2f6!important}
+.academic-design-corporate .ad-cover-copy{background:linear-gradient(100deg,#142f54 0%,#142f54 60%,#2c6684 100%)}
+.academic-design-corporate .ad-cover-copy:after{content:"";position:absolute;right:8%;top:12%;width:30%;height:75%;border:1px solid #ffffff55;border-radius:50%;box-shadow:0 0 0 18px #ffffff0d,0 0 0 36px #ffffff09}
+.academic-design-corporate .ad-content{background:#fff;padding:4%;box-shadow:0 10px 30px #14294a12}
+.academic-design-corporate .ad-image-panel{border-radius:3px 20px 3px 20px}
+@media(max-width:600px){.academic-slide .ad-cover-copy{padding:6%}.academic-slide .ad-content{inset:18% 6% 14%;gap:3%}.academic-slide .ad-copy h2{font-size:clamp(13px,3.5vw,23px)}.academic-slide .ad-copy p{font-size:clamp(5px,1.5vw,8px)}.academic-slide .ad-image-panel{height:72%}}
+@media print{.academic-slide .ad-photo,.academic-slide .ad-cover-copy,.academic-slide .ad-content{ -webkit-print-color-adjust:exact;print-color-adjust:exact}}
