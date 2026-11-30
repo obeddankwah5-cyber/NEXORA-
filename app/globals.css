@@ -210,3 +210,29 @@
 .academic-empty>h3{font:800 14px Manrope;color:#2a4263}.academic-empty>p{font-size:10px;color:#8090a5;line-height:1.6;max-width:360px;margin:auto}
 @media(max-width:1000px){.academic-builder{grid-template-columns:1fr}.academic-preview-panel{position:static}}
 @media(max-width:600px){.academic-preview-panel{padding:9px}.academic-preview-head{align-items:flex-start}.academic-stage{grid-template-columns:23px minmax(0,1fr) 23px;gap:4px}.academic-stage>button{height:32px;width:23px}.academic-thumbnails button{flex-basis:90px;padding:7px}.academic-preview-actions{align-items:flex-start;flex-direction:column}.academic-preview-actions button{width:100%;justify-content:center}.academic-cover h2{font-size:clamp(17px,5vw,28px)}.academic-content-slide h2{font-size:clamp(15px,4vw,25px)}}
+
+
+/* NEXORA premium 4K marketplace finish */
+.template{border:1px solid #dbe4ef;border-radius:15px;overflow:hidden;background:#fff;box-shadow:0 8px 26px #10264c0b;transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+.template:hover{transform:translateY(-5px);border-color:#9ab7dc;box-shadow:0 22px 48px #10264c20}
+.slides-art{height:250px;padding:15px 13px 27px;background:radial-gradient(ellipse at 18% 12%,#ffffff 0%,transparent 48%),linear-gradient(145deg,#e8eef7,#dce6f2)}
+.market-cover{box-shadow:0 22px 50px #0b1c3440}
+.market-cover-photo{filter:saturate(1.12) contrast(1.08);background-size:cover;background-position:center}
+.market-cover-copy h4{font-size:clamp(16px,1.9vw,25px);line-height:1.02;letter-spacing:-.055em}
+.market-cover-copy small{font-size:7px;letter-spacing:.22em}
+.market-cover-brand{font-size:7px;letter-spacing:.28em}
+.cover-card-style-0 .market-cover{border:1px solid #ffffff38}
+.cover-card-style-1 .market-cover{border-radius:15px;box-shadow:0 24px 55px #07172d55}
+.cover-card-style-1 .market-cover:after{content:"";position:absolute;inset:10px;border:1px solid #ffffff55;border-radius:9px;pointer-events:none}
+.cover-card-style-2 .market-cover-accent{filter:drop-shadow(0 15px 20px #0004)}
+.cover-card-style-3 .market-cover{box-shadow:0 20px 45px #10264c2b}
+.cover-card-style-4 .market-cover-copy{backdrop-filter:blur(12px);border:1px solid #ffffff35;box-shadow:0 12px 30px #0002}
+.cover-card-style-5 .market-cover{border-radius:18px;box-shadow:0 20px 45px #0b1c3440}
+.cover-card-style-6 .market-cover{border:1px solid #d9e1eb}
+.cover-card-style-7 .market-cover{border:1px solid #ffffff50}
+.template-info{padding:15px 16px 17px}
+.template-info h3{font-size:14px;letter-spacing:-.025em}
+.template-info>small{letter-spacing:.12em;font-weight:800}
+.template-info button{font-weight:900}
+@media(min-width:1200px){.slides-art{height:270px}.market-cover-copy h4{font-size:clamp(19px,1.6vw,28px)}}
+@media(max-width:760px){.slides-art{height:205px}.market-cover-copy h4{font-size:17px}.template-info{padding:12px}}
