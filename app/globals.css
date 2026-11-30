@@ -364,3 +364,15 @@
 .academic-design-corporate .ad-image-panel{border-radius:3px 20px 3px 20px}
 @media(max-width:600px){.academic-slide .ad-cover-copy{padding:6%}.academic-slide .ad-content{inset:18% 6% 14%;gap:3%}.academic-slide .ad-copy h2{font-size:clamp(13px,3.5vw,23px)}.academic-slide .ad-copy p{font-size:clamp(5px,1.5vw,8px)}.academic-slide .ad-image-panel{height:72%}}
 @media print{.academic-slide .ad-photo,.academic-slide .ad-cover-copy,.academic-slide .ad-content{ -webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+
+/* Five deliberately plain presentation options */
+.plain-template{background:#fff!important;padding:14px}
+.plain-template .cover-stack{width:100%;height:100%;display:grid;place-items:center}
+.plain-template .market-cover{background:#fff!important;color:#1e2d42!important;box-shadow:none;border:1px solid #e4e8ed;border-radius:0;width:100%;height:100%;padding:18px;justify-content:center}
+.plain-template .market-cover-photo,.plain-template .market-cover-accent,.plain-template .market-cover-art,.plain-template .cover-back{display:none!important}
+.plain-template .market-cover-copy{max-width:100%;margin:0}
+.plain-template .market-cover-copy small{font-size:6px;letter-spacing:.12em;color:#7d8998;opacity:1}
+.plain-template .market-cover-copy h4{font:600 clamp(13px,1.5vw,19px)/1.2 Georgia,serif;color:#1e2d42;margin:11px 0}
+.plain-template .market-cover-copy p{font-size:6px;color:#788493;opacity:1}
+.plain-template .market-cover-brand{color:#8a95a3}
